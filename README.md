@@ -6,13 +6,15 @@ I work where energy, optimisation and AI tools meet: modelling decisions in powe
 
 ## Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Transcriptor](https://github.com/nicolofarruggio-droid/transcriptor-public) | Real-time meeting assistant: live transcription with speaker labels, answers grounded in the meeting's documents (BM25 retrieval + LLM), automatic summaries. Local server with Host and Origin checks; unit and end-to-end tests | Node.js, WebSocket, Playwright |
-| [CV Engine](https://github.com/nicolofarruggio-droid/cv-engine) | Builds one-page, ATS-readable CVs (DOCX + PDF) from JSON and checks them: page count, bullet line wrap, blocked phrases, grade format, country rules, keyword coverage | Python, LibreOffice |
-| [Job Search](https://github.com/nicolofarruggio-droid/job-search-public) | Job-search pipeline for Claude Code: agent workflows for scouting, scoring and application dossiers; deterministic scripts for fetching, tracking and reports, tested offline | Python, Node.js, Claude Code |
-| [BigBrotherStudio](https://github.com/nicolofarruggio-droid/bigbrotherstudio-overview) | AI practice-management platform for tax and accounting firms, used by 8 firms. Product overview only: the code is private | Next.js, PostgreSQL (Supabase), Claude API |
-| [Business Case Bootcamp](https://github.com/nicolofarruggio-droid/business-cases-public) | Self-study course for consulting case interviews: 23 lessons stored as validated data and compiled into an offline page (French / Italian, with an English reference column) | Python, HTML |
+Every project except BigBrotherStudio is public, runs offline with fictitious data and needs no API key to try.
+
+| Project | What it is | Try it | Stack |
+|---|---|---|---|
+| [Job Search](https://github.com/nicolofarruggio-droid/job-search-public) | Agent team for a job search on Claude Code: scouting across sources, scoring by salary and career path, one-page tailored CVs, hiring-team finder with work-email estimates and cold-email drafts, and an interactive daily dossier. Deterministic scripts, 150 tests | [Live demo dossier](https://nicolofarruggio-droid.github.io/job-search-public/) · [Codespaces](https://codespaces.new/nicolofarruggio-droid/job-search-public) | Python, Node.js, Claude Code |
+| [CV Engine](https://github.com/nicolofarruggio-droid/cv-engine) | Tailors a one-page, ATS-readable CV to a job ad using only facts from a fact bank: sector detection, profile, keyword line, country rules, line-by-line fact trace and a gap report. 171 tests | [Live gallery](https://nicolofarruggio-droid.github.io/cv-engine/) · [Codespaces](https://codespaces.new/nicolofarruggio-droid/cv-engine) | Python, LibreOffice |
+| [Transcriptor](https://github.com/nicolofarruggio-droid/transcriptor-public) | Real-time meeting assistant: live transcript with speaker labels, answers grounded in the meeting's documents with sources, live briefing and summary. Includes Interwyse, its multi-user product version. Offline replay demo | [Live demo](https://nicolofarruggio-droid.github.io/transcriptor-public/) · [Codespaces](https://codespaces.new/nicolofarruggio-droid/transcriptor-public) | Node.js, WebSocket, Playwright |
+| [Business Case Bootcamp](https://github.com/nicolofarruggio-droid/business-cases-public) | Self-study course for consulting case interviews: 23 lessons, 61 drills, 4 interactive practice cases and 9 MECE frameworks, built as a tested static site | [Live course](https://nicolofarruggio-droid.github.io/business-cases-public/) · [Codespaces](https://codespaces.new/nicolofarruggio-droid/business-cases-public) | Python, JavaScript |
+| [BigBrotherStudio](https://github.com/nicolofarruggio-droid/bigbrotherstudio-overview) | AI practice-management platform for tax and accounting firms. The source is private: the overview describes all 115 functions and the problems they solve | Demo on request | Web app, AI |
 
 Most of this code was written by AI coding agents (Claude Code) under my direction: I define the problem, the rules, the data model and the tests, and I review every change.
 
